@@ -1,0 +1,9 @@
+{
+  "name": "metro-bundler",
+  "version": "1.0.0",
+  "description": "Metro Bundler helpers for React Native and Expo projects: start the bundler, set up metro.config.js, and diagnose common issues",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  }
+}
